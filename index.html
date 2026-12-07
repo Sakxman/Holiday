@@ -25,10 +25,10 @@ h2{font-size:clamp(2rem,5vw,3.2rem);margin-bottom:12px;color:var(--gold)}
 .hero{min-height:100vh;display:flex;flex-direction:column;justify-content:center;align-items:center}
 .ring{font-size:3rem;animation:bob 3s ease-in-out infinite}
 @keyframes bob{50%{transform:translateY(-12px) rotate(8deg)}}
-.hero h1{font-size:clamp(2.8rem,10vw,6.5rem);margin:10px 0;background:linear-gradient(100deg,var(--gold),var(--rose),var(--gold));background-size:220% auto;-webkit-background-clip:text;background-clip:text;color:transparent;animation:shine 6s linear infinite}
-.hero h1 i{font-style:italic;font-weight:500;padding:0 .12em}
-@keyframes shine{to{background-position:220% center}}
-.hero h1 b{display:inline-block;opacity:0;transform:translateY(-60px) rotate(-12deg);animation:drop .8s cubic-bezier(.3,1.5,.5,1) forwards}
+.hero h1{font-size:clamp(2.8rem,10vw,6.5rem);margin:10px 0;color:var(--gold);text-shadow:0 0 40px rgba(255,92,138,.35)}
+.hero h1 i{font-style:italic;font-weight:500;padding:0 .12em;color:var(--rose)}
+.hero h1 b{display:inline-block;opacity:0;transform:translateY(-60px) rotate(-12deg);animation:drop .8s cubic-bezier(.3,1.5,.5,1) forwards;color:var(--gold)}
+.hero h1 b:nth-child(odd){color:#ffd9e4}
 @keyframes drop{to{opacity:1;transform:none}}
 .tag{font-size:1.15rem;opacity:.85;max-width:560px}
 .count{display:flex;gap:12px;flex-wrap:wrap;justify-content:center;margin:34px 0 10px}
